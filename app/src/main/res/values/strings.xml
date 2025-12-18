@@ -1,0 +1,38 @@
+<resources>
+    <string name="app_name">⚡ PowerBill Calc</string>
+    <string name="app_description">Smart Electricity Bill Calculator</string>
+
+    <!-- Months Array -->
+    <string-array name="months_array">
+        <item>January</item>
+        <item>February</item>
+        <item>March</item>
+        <item>April</item>
+        <item>May</item>
+        <item>June</item>
+        <item>July</item>
+        <item>August</item>
+        <item>September</item>
+        <item>October</item>
+        <item>November</item>
+        <item>December</item>
+    </string-array>
+
+    <!-- Rebate Options -->
+    <string-array name="rebate_options">
+        <item>0% (No Rebate)</item>
+        <item>1%</item>
+        <item>2%</item>
+        <item>3%</item>
+        <item>4%</item>
+        <item>5% (Maximum)</item>
+    </string-array>
+
+    <!-- App Info -->
+    <string name="student_name">Siti Sarah Binti Khairi</string>
+    <string name="student_id">2023696388</string>
+    <string name="course_code">ICT602</string>
+    <string name="course_name">Mobile Application Development</string>
+    <string name="copyright">© 2025 PowerBill Calc. All rights reserved.</string>
+    <string name="github_url">https://github.com/Sarah/powerbill-calculator</string>
+</resources>
